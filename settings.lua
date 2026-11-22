@@ -1,5 +1,4 @@
 data:extend({
-  -- Small Electric Pole (Default: 5x5 supply, 7.5 wire)
   {
     type = "double-setting",
     name = "pp-small-supply-size",
@@ -18,7 +17,6 @@ data:extend({
     maximum_value = 64.0,
     order = "a2"
   },
-  -- Medium Electric Pole (Default: 7x7 supply, 9 wire)
   {
     type = "double-setting",
     name = "pp-medium-supply-size",
@@ -37,7 +35,6 @@ data:extend({
     maximum_value = 64.0,
     order = "b2"
   },
-  -- Big Electric Pole (Default: 4x4 supply, 32 wire)
   {
     type = "double-setting",
     name = "pp-big-supply-size",
@@ -56,7 +53,6 @@ data:extend({
     maximum_value = 64.0,
     order = "c2"
   },
-  -- Substation (Default: 18x18 supply, 18 wire)
   {
     type = "double-setting",
     name = "pp-substation-supply-size",

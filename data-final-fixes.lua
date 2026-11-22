@@ -8,7 +8,6 @@ local poles = {
 for pole_name, cfg in pairs(poles) do
   local pole = data.raw["electric-pole"][pole_name]
   if pole then
-    -- Divide by 2 so entering 7 produces a 7x7 area centered on the pole (radius 3.5)
     local radius = settings.startup[cfg.supply].value / 2.0
     pole.supply_area_distance = math.min(radius, 64.0)
     pole.maximum_wire_distance = math.min(settings.startup[cfg.wire].value, 64.0)
