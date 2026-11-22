@@ -1,0 +1,9 @@
+{
+  "name": "PP+",
+  "version": "0.1.0",
+  "title": "PP+",
+  "description": "A mod that allows you to adjust the range and supply area of power poles. There was a mod called \"Better Poles\" that did something similar but it wasn't updated to 2.1 and it disappeared form the mod portal",
+  "author": "hgivm1",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1"]
+}
